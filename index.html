@@ -1,51 +1,237 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon Site Personnel</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kévin Réby · IA et sciences du patrimoine</title>
+  <meta name="description" content="Kévin Réby, chercheur en intelligence artificielle appliquée aux sciences du patrimoine (CNRS, MAP UPR 2002, ERC n-Dame_Heritage).">
+  <meta name="author" content="Kévin Réby">
+  <meta property="og:title" content="Kévin Réby · IA et sciences du patrimoine">
+  <meta property="og:description" content="Vision par ordinateur, TAL, graphes de connaissances et IA neuro-symbolique pour le patrimoine bâti.">
+  <meta property="og:type" content="profile">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">Kévin Réby</a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="#recherche"><span data-lang="fr">Recherche</span><span data-lang="en">Research</span></a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#interventions"><span data-lang="fr">Interventions</span><span data-lang="en">Talks</span></a></li>
+        <li><a href="#encadrement"><span data-lang="fr">Encadrement</span><span data-lang="en">Teaching</span></a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="lang-toggle" type="button" aria-label="Switch to English / Passer en français">
+      <span data-lang="fr">EN</span><span data-lang="en">FR</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Présentation -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="kicker">CNRS · MAP UPR 2002 · ERC n-Dame_Heritage</p>
         <h1>Kévin Réby</h1>
-        <nav>
-            <ul>
-                <li><a href="#about">À propos</a></li>
-                <li><a href="#projects">Projets</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <section id="about">
-        <h2>À propos</h2>
-        <p>Bienvenue sur mon site personnel. Je suis passionné(e) par [ton domaine].</p>
-    </section>
-
-    <section id="projects">
-        <h2>Projets</h2>
-        <div class="gallery">
-            <div class="project">
-                <img src="image1.jpg" alt="Projet 1">
-                <p>Projet 1</p>
-            </div>
-            <div class="project">
-                <img src="image2.jpg" alt="Projet 2">
-                <p>Projet 2</p>
-            </div>
+        <p class="role">
+          <span data-lang="fr">Chercheur en intelligence artificielle et sciences du patrimoine</span>
+          <span data-lang="en">Researcher in artificial intelligence and heritage science</span>
+        </p>
+        <div class="lead" data-lang="fr">
+          <p>Je construis avec les experts des connaissances vérifiables à partir de données hétérogènes, rares et faiblement annotées. Chercheur postdoctoral au laboratoire MAP (CNRS, Marseille) depuis 2023, je travaille dans le projet ERC n-Dame_Heritage sur les données du chantier scientifique de Notre-Dame de Paris, au sein du groupe de travail « Données numériques ».</p>
+          <p>Mes travaux relient la vision par ordinateur, le traitement automatique des langues et la représentation des connaissances. Dans chacun d'eux, l'expert définit les catégories, corrige les sorties des modèles et valide les résultats, et chaque connaissance produite garde la trace de son auteur et de sa méthode.</p>
         </div>
-    </section>
+        <div class="lead" data-lang="en">
+          <p>I work with domain experts to build verifiable knowledge from heterogeneous, scarce and weakly annotated data. Since 2023 I have been a postdoctoral researcher at the MAP laboratory (CNRS, Marseille), in the ERC project n-Dame_Heritage, which studies the data of the scientific worksite of Notre-Dame de Paris. I belong to its “Digital Data” working group.</p>
+          <p>My work connects computer vision, natural language processing and knowledge representation. Experts define the categories, correct model outputs and validate results, and every piece of knowledge keeps track of its author and method.</p>
+        </div>
+        <p class="links">
+          <a href="https://cv.hal.science/kevin-reby">HAL</a>
+          <a href="mailto:kevin.reby@cnrs.fr">kevin.reby@cnrs.fr</a>
+        </p>
+      </div>
+      <aside class="facts">
+        <dl>
+          <dt><span data-lang="fr">Poste actuel</span><span data-lang="en">Current position</span></dt>
+          <dd><span data-lang="fr">Chercheur postdoctoral en IA, MAP (UPR 2002 CNRS), Marseille</span><span data-lang="en">Postdoctoral researcher in AI, MAP (UPR 2002 CNRS), Marseille</span></dd>
+          <dt><span data-lang="fr">Doctorat</span><span data-lang="en">PhD</span></dt>
+          <dd><span data-lang="fr">Informatique, LaBRI, Université de Bordeaux, 2022</span><span data-lang="en">Computer science, LaBRI, University of Bordeaux, 2022</span></dd>
+          <dt><span data-lang="fr">Thèmes</span><span data-lang="en">Topics</span></dt>
+          <dd><span data-lang="fr">Modèles de fondation, segmentation, entités nommées, graphes de connaissances, IA neuro-symbolique</span><span data-lang="en">Foundation models, segmentation, named entity recognition, knowledge graphs, neuro-symbolic AI</span></dd>
+          <dt><span data-lang="fr">Distinction</span><span data-lang="en">Award</span></dt>
+          <dd>Best Paper Award, ACM Multimedia SUMAC 2024</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
 
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Tu peux me contacter via <a href="mailto:tonemail@example.com">mon email</a>.</p>
-    </section>
+  <!-- Recherche -->
+  <section id="recherche" class="section">
+    <div class="wrap">
+      <h2><span data-lang="fr">Axes de recherche</span><span data-lang="en">Research</span></h2>
 
-    <footer>
-        <p>&copy; 2025 Mon Nom. Tous droits réservés.</p>
-    </footer>
+      <div class="cards">
+        <article class="card">
+          <p class="card-tag"><span data-lang="fr">Images · depuis 2023</span><span data-lang="en">Images · since 2023</span></p>
+          <h3><span data-lang="fr">Modèles de fondation et jeux de données guidés par l'expert</span><span data-lang="en">Foundation models and expert-guided datasets</span></h3>
+          <p data-lang="fr">Le chantier de Notre-Dame a produit environ 180 000 photographies et 5 000 nuages de points. Une chaîne Grounding DINO, SAM et CLIP guidée par le vocabulaire des experts segmente ces images sans réentraînement (mIoU de 77,0 pour SAM). Ces modèles manquent toutefois la plupart des altérations de la pierre, ce qui m'a conduit à construire des jeux de données d'altérations dans lesquels la géométrie 3D propage chaque annotation experte sur les autres vues : une annotation en produit en moyenne dix-huit. Les jeux obtenus réunissent 5 389 altérations en 25 classes, 2 556 éléments architecturaux et 1 540 décors.</p>
+          <p data-lang="en">The Notre-Dame worksite produced about 180,000 photographs and 5,000 point clouds. A Grounding DINO, SAM and CLIP pipeline guided by the experts' vocabulary segments these images without retraining (mIoU of 77.0 for SAM). These models miss most stone alterations, so I built alteration datasets in which 3D geometry propagates each expert annotation to other views, producing eighteen annotations on average from one. The resulting datasets gather 5,389 alterations in 25 classes, 2,556 architectural elements and 1,540 decorations.</p>
+        </article>
 
+        <article class="card">
+          <p class="card-tag"><span data-lang="fr">Textes · depuis 2024</span><span data-lang="en">Texts · since 2024</span></p>
+          <h3><span data-lang="fr">Entités nommées et thésaurus</span><span data-lang="en">Named entities and thesauri</span></h3>
+          <p data-lang="fr">J'ai constitué le premier corpus de reconnaissance d'entités nommées annoté par des experts pour le patrimoine bâti, bilingue, avec une taxonomie de 25 types d'entités. Des modèles de langage pré-annotent le corpus, que les experts corrigent ensuite ; les modèles affinés atteignent un F1 de 0,97 en français et de 0,91 en anglais. Les termes alimentent un thésaurus SKOS dans Opentheso, révisé à l'aide de modèles de langage exécutés localement (LLMtheso), et le projet TAC mené avec le LIRIS étend cette démarche aux agents.</p>
+          <p data-lang="en">I built the first expert-annotated named entity recognition corpus for built heritage, bilingual, with a taxonomy of 25 entity types. Language models pre-annotate the corpus and experts then correct it; fine-tuned models reach an F1 of 0.97 in French and 0.91 in English. The terms feed a SKOS thesaurus in Opentheso, revised with locally run language models (LLMtheso), and the TAC project with LIRIS extends this approach to agents.</p>
+        </article>
+
+        <article class="card">
+          <p class="card-tag"><span data-lang="fr">Connaissances · depuis 2023</span><span data-lang="en">Knowledge · since 2023</span></p>
+          <h3><span data-lang="fr">Graphes de connaissances et raisonnement spatial</span><span data-lang="en">Knowledge graphs and spatial reasoning</span></h3>
+          <p data-lang="fr">Un graphe fondé sur le CIDOC CRM relie chaque annotation à sa trace 2D, sa géométrie 3D, ses descripteurs visuels et ses concepts de thésaurus, en gardant sa provenance (PROV-O). La modélisation des relations RCC8 dans le CIDOC CRM donne au graphe un socle de raisonnement spatial qualitatif. Sur la façade occidentale, une requête sur les fissures retrouve plus de 400 annotations reliées aux chapelles, aux voûtes et aux activités de diagnostic.</p>
+          <p data-lang="en">A CIDOC CRM knowledge graph links each annotation to its 2D trace, 3D geometry, visual descriptors and thesaurus concepts, while keeping its provenance (PROV-O). Modelling RCC8 relations in CIDOC CRM gives the graph a basis for qualitative spatial reasoning. On the west façade, a query on cracks retrieves more than 400 annotations linked to chapels, vaults and diagnostic activities.</p>
+        </article>
+
+        <article class="card">
+          <p class="card-tag"><span data-lang="fr">En cours</span><span data-lang="en">Ongoing</span></p>
+          <h3><span data-lang="fr">Apprentissage sur graphes, annotation frugale et IA neuro-symbolique</span><span data-lang="en">Graph learning, frugal annotation and neuro-symbolic AI</span></h3>
+          <p data-lang="fr">Je développe des réseaux de neurones sur graphes (GCN, GAT) pour la classification de nœuds et la complétion de liens, avec des agents spécialisés par communauté, testés sur des mosaïques byzantines. L'apprentissage actif et l'apprentissage few-shot réduisent le nombre d'annotations expertes. Un raisonnement spatio-temporel (RCC8, algèbre d'Allen, règles expertes) relie une dégradation à son état antérieur et à la structure porteuse, et ses incertitudes désignent les observations à soumettre aux experts.</p>
+          <p data-lang="en">I develop graph neural networks (GCN, GAT) for node classification and link completion, with community-specific agents tested on Byzantine mosaics. Active and few-shot learning reduce the number of expert annotations. Spatio-temporal reasoning (RCC8, Allen's interval algebra, expert rules) links a degradation to its earlier state and to the load-bearing structure, and its uncertainties point to the observations that experts should review.</p>
+        </article>
+      </div>
+
+      <div class="prior">
+        <h3><span data-lang="fr">Parcours antérieur</span><span data-lang="en">Earlier work</span></h3>
+        <p data-lang="fr">Formé à la bioinformatique puis aux systèmes d'information en santé (master SITIS, ISPED, Bordeaux), j'ai soutenu en 2022 au LaBRI une thèse CIFRE sur l'analyse de la posture par apprentissage profond, sous la direction de Marie Beurton-Aimar. Data scientist chez Lucine (e-santé, 2018-2023), j'ai contribué à un dispositif d'évaluation automatique de la douleur à partir de la posture et du visage, conçu avec des cliniciens et protégé par le brevet européen EP3847658.</p>
+        <p data-lang="en">Trained in bioinformatics and then in health information systems (SITIS master's degree, ISPED, Bordeaux), I defended a CIFRE PhD at LaBRI in 2022 on posture analysis with deep learning, supervised by Marie Beurton-Aimar. As a data scientist at Lucine (e-health, 2018-2023), I contributed to an automatic pain assessment device based on posture and facial behaviour, designed with clinicians and protected by European patent EP3847658.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications -->
+  <section id="publications" class="section alt">
+    <div class="wrap">
+      <h2>Publications</h2>
+      <p class="note"><span data-lang="fr">Liste complète sur</span><span data-lang="en">Full list on</span> <a href="https://cv.hal.science/kevin-reby">HAL</a>.</p>
+
+      <h3 class="pub-group"><span data-lang="fr">Revue et chapitre d'ouvrage</span><span data-lang="en">Journal and book chapter</span></h3>
+      <ol class="pubs">
+        <li><span class="year">2026</span><div><b>Réby, K.</b>, De Luca, L. <cite>Semantic and Geometric Datasets Creation for Monument Analysis: A Framework for Expert-Guided Annotation and AI Models.</cite> <span class="venue">ACM Journal on Computing and Cultural Heritage (JOCCH)</span>. <a href="https://doi.org/10.1145/3814960">doi:10.1145/3814960</a></div></li>
+        <li><span class="year">2024</span><div><b>Réby, K.</b>, Guillem, A., De Luca, L. <cite>Hybrid Construction of Knowledge Graph and Deep Learning Experiments for Notre-Dame de Paris' Data.</cite> In <span class="venue">Advances in Representation: New AI- and XR-Driven Transdisciplinarity</span>, Springer Nature, p. 467-482.</div></li>
+      </ol>
+
+      <h3 class="pub-group"><span data-lang="fr">Conférences et ateliers internationaux</span><span data-lang="en">International conferences and workshops</span></h3>
+      <ol class="pubs">
+        <li><span class="year">2026</span><div><b>Réby, K.</b>, Peron, E., Arese, P., De Luca, L. <cite>A Fine-Grained Expert-Annotated Dataset for Named Entity Recognition in Built Heritage.</cite> <span class="venue">Eurographics Workshop on Graphics and Cultural Heritage (GCH 2026)</span>, Barcelona.</div></li>
+        <li><span class="year">2024</span><div>Willot, L.*, <b>Réby, K.</b>*, Manuel, A., Gouet-Brunet, V., Vodislav, D., De Luca, L. <cite>Creating a Dataset for the Detection and Segmentation of Degradation Phenomena in Notre-Dame de Paris.</cite> <span class="venue">SUMAC, ACM Multimedia Workshops</span>, Melbourne. <span class="award">Best Paper Award</span> <a href="https://doi.org/10.1145/3689094.3689473">doi:10.1145/3689094.3689473</a></div></li>
+        <li><span class="year">2024</span><div>Comte, F., Pamart, A., <b>Réby, K.</b>, et al. <cite>Strategies for Massive 3D Digitalization.</cite> <span class="venue">3D-ARCH, ISPRS Archives</span>.</div></li>
+        <li><span class="year">2023</span><div><b>Réby, K.</b>, Guillem, A., De Luca, L. <cite>Semantic Segmentation using Foundation Models for Cultural Heritage: an Experimental Study on Notre-Dame de Paris.</cite> <span class="venue">ICCV Workshop on Electronic Cultural Heritage (e-Heritage)</span>, Paris. <a href="https://hal.science/hal-04275484v1">HAL</a></div></li>
+        <li><span class="year">2023</span><div>Guillem, A., Gros, A., <b>Réby, K.</b>, et al. <cite>RCC8 for CIDOC CRM: Semantic Modeling of Mereological and Topological Spatial Relations in Notre-Dame de Paris.</cite> <span class="venue">SWODCH'23</span>, Athens.</div></li>
+      </ol>
+
+      <h3 class="pub-group"><span data-lang="fr">Autres productions</span><span data-lang="en">Other outputs</span></h3>
+      <ol class="pubs">
+        <li><span class="year"><span data-lang="fr">soumis</span><span data-lang="en">submitted</span></span><div>Guillem, A., <b>Réby, K.</b>, et al. <cite>LLMtheso, a Neuro-Symbolic AI Workflow with LLMs and SKOS.</cite></div></li>
+        <li><span class="year">2021</span><div><b>Réby, K.</b>, Beurton-Aimar, M. <span data-lang="fr"><cite>Reconnaissance d'émotions à partir de la posture par LSTM.</cite></span><span data-lang="en"><cite>Emotion recognition from posture with LSTM networks</cite> (in French).</span> <span class="venue">RJCIA</span>.</div></li>
+        <li><span class="year">2021</span><div><span data-lang="fr">Brevet européen EP3847658, évaluation automatique de la douleur par analyse de la posture et du visage (Lucine).</span><span data-lang="en">European patent EP3847658, automatic pain assessment from posture and facial analysis (Lucine).</span></div></li>
+        <li><span class="year">&nbsp;</span><div><span data-lang="fr">Article de diffusion dans <cite>Culture et Recherche</cite> n° 147 (ministère de la Culture), p. 8-12.</span><span data-lang="en">Outreach article in <cite>Culture et Recherche</cite> no. 147 (French Ministry of Culture), p. 8-12.</span></div></li>
+      </ol>
+      <p class="note">* <span data-lang="fr">co-premiers auteurs</span><span data-lang="en">equal contribution</span></p>
+    </div>
+  </section>
+
+  <!-- Interventions -->
+  <section id="interventions" class="section">
+    <div class="wrap">
+      <h2><span data-lang="fr">Conférences invitées et interventions</span><span data-lang="en">Invited talks</span></h2>
+      <ul class="timeline">
+        <li><span class="date"><span data-lang="fr">nov. 2026</span><span data-lang="en">Nov 2026</span></span><div><span data-lang="fr">Journées thématiques <i>IA en architecture</i>, ENSAG, MIAI et PEPR ICCARE, Grenoble.</span><span data-lang="en"><i>AI in Architecture</i> thematic days, ENSAG, MIAI and PEPR ICCARE, Grenoble.</span> <cite lang="fr">Panorama des usages de l'IA dans la recherche sur le patrimoine culturel.</cite></div></li>
+        <li><span class="date"><span data-lang="fr">oct. 2026</span><span data-lang="en">Oct 2026</span></span><div><span data-lang="fr">École thématique CNRS OPUS sur les opacités épistémiques, Fréjus.</span><span data-lang="en">CNRS OPUS thematic school on epistemic opacity, Fréjus.</span> <cite lang="fr">De l'opacité algorithmique à une IA responsable ; De l'apprentissage profond à l'IA neuro-symbolique pour les sciences du patrimoine.</cite></div></li>
+        <li><span class="date"><span data-lang="fr">mai 2026</span><span data-lang="en">May 2026</span></span><div>Industrial Simulation Conference (ISC), <span data-lang="fr">Saint-Sébastien.</span><span data-lang="en">San Sebastián.</span> <cite>From Deep Learning to Neuro-Symbolic AI: Building Explainable Frameworks for Cultural Heritage Sciences.</cite></div></li>
+        <li><span class="date"><span data-lang="fr">nov. 2025</span><span data-lang="en">Nov 2025</span></span><div><span data-lang="fr">Journée scientifique du pôle AM2I, Université de Lorraine, Nancy.</span><span data-lang="en">AM2I research day, Université de Lorraine, Nancy.</span> <cite lang="fr">Expérimentations sur les données de Notre-Dame de Paris : développer une culture critique de l'IA.</cite></div></li>
+        <li><span class="date"><span data-lang="fr">sept. 2025</span><span data-lang="en">Sep 2025</span></span><div><span data-lang="fr">Journée d'étude <i>L'IA et l'écriture</i>, MSH Bordeaux.</span><span data-lang="en"><i>AI and Writing</i> study day, MSH Bordeaux.</span> <cite lang="fr">L'IA appliquée au patrimoine culturel : le cas de Notre-Dame de Paris.</cite></div></li>
+        <li><span class="date"><span data-lang="fr">janv. 2025</span><span data-lang="en">Jan 2025</span></span><div><span data-lang="fr">Atelier pictorIA (Huma-Num), École nationale des chartes.</span><span data-lang="en">pictorIA workshop (Huma-Num), École nationale des chartes.</span> <cite lang="fr">Sur mesure ou prêt-à-porter ? Réutilisation des modèles en vision par ordinateur.</cite></div></li>
+        <li><span class="date"><span data-lang="fr">nov. 2024</span><span data-lang="en">Nov 2024</span></span><div><span data-lang="fr">Consortium pictorIA, DHNord, Lille.</span><span data-lang="en">pictorIA consortium, DHNord, Lille.</span> <cite lang="fr">L'IA et les données de Notre-Dame de Paris : de la théorie à la pratique.</cite></div></li>
+        <li><span class="date"><span data-lang="fr">mai 2024</span><span data-lang="en">May 2024</span></span><div><span data-lang="fr">2<sup>e</sup> journée CNRS <i>Deep Learning for Science</i>, Paris.</span><span data-lang="en">2nd CNRS <i>Deep Learning for Science</i> day, Paris.</span></div></li>
+        <li><span class="date"><span data-lang="fr">oct. 2023</span><span data-lang="en">Oct 2023</span></span><div>REAACH Symposium.</div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Encadrement et enseignement -->
+  <section id="encadrement" class="section alt">
+    <div class="wrap two-col">
+      <div>
+        <h2><span data-lang="fr">Encadrement</span><span data-lang="en">Supervision</span></h2>
+        <ul class="plain">
+          <li><span data-lang="fr"><b>Doctorat</b>, L. Willot (CY Cergy Paris Université, 2023-2026), participation à l'encadrement : structuration et exploration de corpus d'images pour le suivi des chantiers de restauration.</span><span data-lang="en"><b>PhD</b>, L. Willot (CY Cergy Paris Université, 2023-2026), co-supervision: structuring and exploring image corpora to monitor restoration worksites.</span></li>
+          <li><span data-lang="fr"><b>Doctorat</b>, G. Flenghi (Sapienza Università di Roma, 2024-2025), co-encadrement : écosystème numérique pour l'étude des mosaïques byzantines.</span><span data-lang="en"><b>PhD</b>, G. Flenghi (Sapienza Università di Roma, 2024-2025), co-supervision: a digital ecosystem for the study of Byzantine mosaics.</span></li>
+          <li><span data-lang="fr"><b>Master 2</b>, E. Peron (2026, entités nommées dans les archives de Notre-Dame) ; S. Paolorsi (2025, curation de données) ; stage 2027 avec le CICRP sur le diagnostic patrimonial par drone multicapteurs.</span><span data-lang="en"><b>Master's</b>, E. Peron (2026, named entities in the Notre-Dame archives); S. Paolorsi (2025, data curation); 2027 internship with CICRP on heritage diagnosis with a multi-sensor drone.</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2><span data-lang="fr">Enseignement</span><span data-lang="en">Teaching</span></h2>
+        <ul class="plain">
+          <li><span data-lang="fr"><b>ESDM Marseille</b> (2026), DSAA Espace : <i>Créativités artificielles</i>, cours et travaux dirigés.</span><span data-lang="en"><b>ESDM Marseille</b> (2026), design school: <i>Artificial creativities</i>, lectures and tutorials.</span></li>
+          <li><span data-lang="fr"><b>ENSA Marseille</b> (2025-2026) : <i>IA générative pour l'architecture</i>, cours et ateliers.</span><span data-lang="en"><b>ENSA Marseille</b> (2025-2026), school of architecture: <i>Generative AI for architecture</i>, lectures and workshops.</span></li>
+          <li><span data-lang="fr"><b>Formation continue CNRS</b> (2025) : <i>Deep learning et patrimoine culturel</i>.</span><span data-lang="en"><b>CNRS continuing education</b> (2025): <i>Deep learning and cultural heritage</i>.</span></li>
+        </ul>
+        <h2 class="mt"><span data-lang="fr">Communauté</span><span data-lang="en">Service</span></h2>
+        <ul class="plain">
+          <li><span data-lang="fr">Comités de programme : SINT4CH (CVPR 2026), Digital Heritage 2025, ACM Web3D 2025.</span><span data-lang="en">Program committees: SINT4CH (CVPR 2026), Digital Heritage 2025, ACM Web3D 2025.</span></li>
+          <li><span data-lang="fr">Relecteur pour ACM JOCCH, npj Heritage Science, Digital Humanities, Multimedia Tools and Applications.</span><span data-lang="en">Reviewer for ACM JOCCH, npj Heritage Science, Digital Humanities, Multimedia Tools and Applications.</span></li>
+          <li><span data-lang="fr">GDR Internet, IA et Société, MaDICS, IASIS, RADIA ; SIF ; AFIA ; consortium 3DHN.</span><span data-lang="en">CNRS research networks Internet, AI and Society, MaDICS, IASIS, RADIA; SIF; AFIA; 3DHN consortium.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p data-lang="fr">MAP, UPR 2002 CNRS, Marseille.</p>
+      <p data-lang="en">MAP, UPR 2002 CNRS, Marseille, France.</p>
+      <p class="links">
+        <a href="mailto:kevin.reby@cnrs.fr">kevin.reby@cnrs.fr</a>
+        <a href="https://cv.hal.science/kevin-reby">cv.hal.science/kevin-reby</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Kévin Réby · <span data-lang="fr">Dernière mise à jour : décembre 2026</span><span data-lang="en">Last updated: December 2026</span></p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    var initial = saved || ((navigator.language || 'fr').toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en');
+    function setLang(l) {
+      root.setAttribute('lang', l);
+      root.dataset.ui = l;
+      try { localStorage.setItem('lang', l); } catch (e) {}
+    }
+    setLang(initial);
+    document.querySelector('.lang-toggle').addEventListener('click', function () {
+      setLang(root.dataset.ui === 'fr' ? 'en' : 'fr');
+    });
+  })();
+</script>
 </body>
 </html>
